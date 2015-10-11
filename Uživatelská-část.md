@@ -6,7 +6,7 @@
 <p>Systém funguje na principu pozvánek. To znamená, že se do systému nemůže zaregistrovat
    kdokoliv. Stávající uživatelé mají ve svých rukou nástroj, díky kterému mohou
    zaslat pozvánku člověku, který v systému není zaregistrován. Tento nástroj naleznete
-   <a href="/subdom/vycetky-doctrine/account/detail">ve svém profilu</a>.</p>
+   ve svém profilu.</p>
 
 <p>Po odeslání pozvánky obdrží člověk, jemuž byla pozvánka odeslána, E-mail, ve kterém
     bude kromě samotné zprávy i odkaz na registrační stránku. Tento odkaz je platný
@@ -17,7 +17,7 @@
 <p>Pokud se systému nepodaří pozvánku odeslat, má uživatel možnost tuto pozvánku odeslat znovu
     pres systém každých 24 hodin. Pokud se pozvánku nedaří odeslat i na několikátý pokus,
     může uživatel odeslat registrační číslo pozvánky sám. Toto číslo poté uživatel uplatní
-    na přihlašovací stránce <a href="/subdom/vycetky-doctrine/user/invitation/application">v sekci registrace</a>.</p>
+    na přihlašovací stránce v sekci registrace.</p>
 
 <h3><a name="zmena-hesla">Změna hesla</a></h3>
 <p>Uživatel si může ve svém profilu nechat změnit heslo. Ke změně hesla je ale nutné znát heslo
@@ -25,7 +25,7 @@
 
 <h3><a name="zapomenute-heslo">Zapomenuté heslo</a></h3>
 <p>Pokud uživatel zapomene heslo, je možné si
-    <a href="/subdom/vycetky-doctrine/user/password/reset">zapomenuté heslo obnovit</a>.
+    zapomenuté heslo obnovit.
     Uživateli stačí zadat E-mail, který uvedl při registraci svého účtu. Po odeslání formuláře
     uživatel obdrží na svůj registrační E-mail zprávu, ve které bude odkaz na stránku, kde
     bude možné si změnit zapomenuté heslo. <strong>Platnost tohoto odkazu je 1 den</strong> od
@@ -33,7 +33,7 @@
     změnit. Pokud uživatel nestihne změnit své heslo, odkaz na změnu hesla přestane být aktivní.</p>
 
 <h3><a name="profil-uzivatele">Profil uživatele</a></h3>
-<p><a href="/subdom/vycetky-doctrine/account/detail">V profilu uživatele</a> naleznete kromě systému odesílání pozvánek
+<p>V profilu uživatele naleznete kromě systému odesílání pozvánek
     i informace o uživateli a základní statistické údaje týkající se práce zanesené ve výčetkách. Jedná
     se pouze o odpracované dny a hodiny. Veškeré hodnoty se vztahují pouze k aktuálně přihlášenému
     uživateli.</p>
@@ -73,12 +73,12 @@
     formulářem pro zadání zprávy.</p>
 
 <p>Zprávu je možné obohatit o tučné písmo, kurzívu či odkazy. Více je popsáno u
-    <a href="/subdom/vycetky-doctrine/mail-box/new-message">samotného formuláře v nápovědě</a>.</p>
+    samotného formuláře v nápovědě.</p>
 
 <h2>Výčetky</h2>
 
 <h3><a name="zalozeni-vycetky">Založení výčetky</a></h3>
-<p>Při <a href="/subdom/vycetky-doctrine/listing/add/">zakládání výčetky</a> uživatel vyplní pouze měsíc a rok, ke
+<p>Při zakládání výčetky uživatel vyplní pouze měsíc a rok, ke
     kterému se výčetka vztahuje. Nepovinnou položkou je položka "popis výčetky", ve které si
     uživatel může blíže specifikovat výčetku. Pokud má uživatel vytvořeno více výčetek, díky popisu
     rychle rozpozná o jaké výčetky se jedná. Tento popis je zobrazen při jakékoliv práci s výčetkou.</p>
