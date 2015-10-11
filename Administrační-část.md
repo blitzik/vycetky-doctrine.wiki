@@ -18,7 +18,7 @@ Administrátor může: (v rámci jiných uživatelů)
 
 ## Systém zpráv
 
-Administrátor může rozesílat hromadné zprávy.
+Administrátor může rozesílat hromadné zprávy. Kromě klasických uživatelských zpráv může také zasílat zprávy  označené jako zprávy od administrátora, které budou barevně odlišeny.
 
 ## Zálohy
 
