@@ -20,3 +20,6 @@ Administrátor může: (v rámci jiných uživatelů)
 
 Administrátor může rozesílat hromadné zprávy.
 
+## Zálohy
+
+Kromě automatických záloh může administrátor zálohovat i manuálně v sekci záloh databáze.
