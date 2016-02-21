@@ -119,6 +119,10 @@
     Lze upravit jméno zaměstnavatele a jméno vlastníka výčetky. Dále může
     uživatel nastavit, aby se ve výčetce zobrazoval celkový součet různých hodin.</p>
 
+<h3<a name="hromadne-generovani-vycetek">Hromadné generování PDF výčetek</a></h3>
+<p>Systém také podporuje hromadné generování výčetek. Lze generovat výčetky po celých letech.
+   Výstupem je zszipovaný soubor s vygenerovanými PDF soubory.</p>
+
 <h3><a name="hromadna-zmena-casu">Hromadná změna času</a></h3>
 <p>Při hromadné změně výčetky budou změněny všechny řádky, které
     uživatel označí. Provedené změny lze promítnout do nové výčetky po zaškrtnutí
